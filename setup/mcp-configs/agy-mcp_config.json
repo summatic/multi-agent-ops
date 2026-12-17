@@ -1,0 +1,41 @@
+{
+    "mcpServers": {
+        "github": {
+            "args": [
+                "$HOME/workspace/agents/codebase/mcp/github_mcp.py"
+            ],
+            "command": "python3",
+            "disabled": false,
+            "env": {
+                "AGENT_NAME": "agy"
+            }
+        },
+        "google-drive": {
+            "args": [
+                "$HOME/workspace/agents/codebase/mcp/drive_mcp.py"
+            ],
+            "command": "python3",
+            "disabled": false
+        },
+        "slack": {
+            "args": [
+                "$HOME/workspace/agents/codebase/mcp/slack_mcp.py"
+            ],
+            "command": "python3",
+            "disabled": false,
+            "env": {
+                "AGENT_NAME": "agy"
+            }
+        },
+        "ops-db": {
+            "args": [
+                "$HOME/workspace/agents/codebase/mcp/ops_mcp.py"
+            ],
+            "command": "python3",
+            "disabled": false,
+            "env": {
+                "AGENT_NAME": "agy"
+            }
+        }
+    }
+}

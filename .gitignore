@@ -1,0 +1,19 @@
+# 비밀값·개인 데이터는 레포에 넣지 않는다
+mcp/private/
+**/private/
+*.pem
+*.key
+.env
+.env.*
+credentials.json
+service-account.json
+token.json
+
+# 실행 중 생성되는 데이터
+space/data.json
+mission-state.json
+__pycache__/
+*.pyc
+db/ops.db
+db/ops.db-wal
+db/ops.db-shm
