@@ -12,7 +12,9 @@
 - `db/opsdb.py` — DB 기록·payload 생성
 - `db/ops_mcp.py` — ops-db MCP 서버
 - `shared/` — 초안·중간 산출물
-- `workflows/` — 워크플로우 템플릿 (비공개)
+- `workflows/private/` — 비공개 템플릿 (레포에 포함되지 않음, 기본값)
+- `workflows/public/` — 공개 지정 템플릿만 (`workflows/public/README.md` 참고)
+- `workflows/instantiate.py` — 템플릿을 private/public 양쪽에서 찾아 미션 그래프로 인스턴스화
 - `.env` — 실값 ID (커밋·공유 금지)
 
 ## 도구

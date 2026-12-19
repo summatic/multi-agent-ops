@@ -4,7 +4,7 @@
 
 ## 그래프 구성
 1. 접수: 공간 보드에서 새 안건(status=discussing, 미실행)을 감지한다.
-2. 분해: 반복 유형 안건은 워크플로우 템플릿(`~/workspace/agents/workflows/*.yaml`, evoroute 방식)을 먼저 쓴다. `python3 ~/workspace/agents/workflows/instantiate.py <템플릿> --agenda-id <공간 안건 ID> --set key=value`로 검증(중복 id·없는 의존·순환 거부) 후 운용 DB에 기록하고 payload를 공간에 동기화한다. 템플릿이 없는 안건만 Muse(Conductor)이 노드 그래프로 나눈다.
+2. 분해: 반복 유형 안건은 워크플로우 템플릿(`~/workspace/agents/workflows/{private,public}/*.yaml`, evoroute 방식)을 먼저 쓴다. `python3 ~/workspace/agents/workflows/instantiate.py <템플릿> --agenda-id <공간 안건 ID> --set key=value`로 검증(중복 id·없는 의존·순환 거부) 후 운용 DB에 기록하고 payload를 공간에 동기화한다. 템플릿이 없는 안건만 Muse(Conductor)이 노드 그래프로 나눈다.
    - 노드 = 일꾼 작업 1개 (담당 에이전트, 입력, 산출물, 완료 기준)
    - 간선 = 의존성. 선행 노드가 끝나야 후행 노드가 시작된다.
    - 의존성 없는 노드는 병렬 실행한다.
