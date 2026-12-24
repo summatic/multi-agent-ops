@@ -4,6 +4,8 @@ Muse이 지휘하고 Claude·Codex·agy 세 CLI가 Slack·Drive·GitHub에
 각자 직접 연결돼 일하는 멀티 에이전트 운용 구조. 최종 결정은 사람이 내린다.
 실제 운용 기준.
 
+![멀티 에이전트 운영 구조](assets/architecture-slide.png)
+
 ## 전체 구성도
 
 ```
